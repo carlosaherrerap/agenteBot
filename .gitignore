@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment variables (IMPORTANTE: copiar .env.example a .env)
-.env
-.env.local
 .env.*.local
 
 # Logs
@@ -27,7 +25,6 @@ Thumbs.db
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -43,3 +40,8 @@ tmp/
 temp/
 *.tmp
 
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
